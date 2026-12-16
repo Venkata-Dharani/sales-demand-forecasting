@@ -1,65 +1,94 @@
 # Sales Demand Forecasting
 
-A machine learning project that analyzes historical grocery retail sales data and predicts transaction-level sales using Linear Regression.
-
 ## Project Overview
 
-This project uses the Supermart Grocery Sales dataset to explore retail sales patterns and build a basic regression model for sales prediction.
+This project uses Python and Machine Learning to analyze historical grocery retail sales data and predict sales values using a Linear Regression model.
 
-The objective is to understand how historical sales-related information can be used to estimate sales values using machine learning.
+The project focuses on data preprocessing, exploratory data analysis, feature engineering, model development, and performance evaluation.
+
+## Objectives
+
+- Analyze historical grocery sales data.
+- Identify sales patterns across product categories and regions.
+- Perform data cleaning and preprocessing.
+- Build a Machine Learning model for retail sales prediction.
+- Evaluate model performance using regression metrics.
 
 ## Dataset
 
-- **Dataset:** Supermart Grocery Sales
-- **Records:** 9,994
-- **Features:** 11 columns
+**Dataset:** Supermart Grocery Sales
 
-Important columns include:
+- Total records: 9,994 (before cleaning)
+- Total columns: 11
+
+The dataset contains information such as:
+
 - Order ID
 - Customer Name
-- Category and Sub Category
-- City and State
+- Category
+- Sub Category
+- City
 - Order Date
 - Region
 - Sales
 - Discount
 - Profit
+- State
 
 ## Technologies Used
 
 - Python
-- Pandas – Data manipulation and analysis
-- NumPy – Numerical operations
-- Matplotlib – Data visualization
-- Scikit-learn – Machine learning
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- Jupyter Notebook
 
 ## Project Workflow
 
-1. **Data Loading:** Imported the grocery sales dataset using Pandas.
-2. **Data Exploration:** Examined dataset structure, data types and statistical summaries.
-3. **Data Cleaning:** Checked and handled missing values.
-4. **Feature Engineering:** Extracted month and year from the order date.
-5. **Feature Selection:** Used month, year and profit as input features.
-6. **Model Training:** Implemented a Linear Regression model.
-7. **Model Evaluation:** Evaluated predictions using Root Mean Squared Error (RMSE).
-8. **Visualization:** Compared actual and predicted sales using a scatter plot.
+### 1. Data Loading
+Loaded the grocery sales dataset using Pandas.
 
-## Machine Learning Model
+### 2. Data Exploration
+Explored the dataset using `head()`, `info()`, and `describe()`.
 
-**Algorithm:** Linear Regression
+### 3. Data Preprocessing
+- Checked and handled missing values.
+- Converted order dates into datetime format.
+- Extracted month and year from order dates.
 
-**Input Features:**
+### 4. Exploratory Data Analysis
+- Analyzed total sales by product category.
+- Analyzed total sales across different regions.
+- Visualized sales patterns using Matplotlib.
+
+### 5. Feature Selection
+Selected relevant features such as:
 - Month
 - Year
-- Profit
+- Discount
+- Category
+- Sub Category
+- City
+- Region
 
-**Target Variable:** Sales
+**Target variable:** Sales
 
-**Train-Test Split:** 80% training and 20% testing.
+### 6. Model Development
+- Used Linear Regression.
+- Applied One-Hot Encoding to categorical features.
+- Split the dataset into training and testing sets (80:20).
+- Trained the model using Scikit-learn.
 
-**Evaluation Metric:** Root Mean Squared Error (RMSE)
+### 7. Model Evaluation
 
-**Recorded RMSE:** Approximately 461.13
+Evaluated model performance using:
+
+- Mean Absolute Error (MAE)
+- Root Mean Squared Error (RMSE)
+- R² Score
+
+Also visualized actual sales values against predicted sales values.
 
 ## Repository Structure
 
@@ -75,44 +104,43 @@ sales-demand-forecasting/
 └── README.md
 ```
 
-## How to Run
+## How to Run the Project
 
 1. Clone the repository:
 
-   ```bash
-   git clone https://github.com/Venkata-Dharani/sales-demand-forecasting.git
-   ```
+```bash
+git clone https://github.com/Venkata-Dharani/sales-demand-forecasting.git
+```
 
 2. Navigate to the project directory:
 
-   ```bash
-   cd sales-demand-forecasting
-   ```
+```bash
+cd sales-demand-forecasting
+```
 
 3. Install the required libraries:
 
-   ```bash
-   pip install pandas numpy matplotlib scikit-learn jupyter
-   ```
+```bash
+pip install pandas numpy matplotlib scikit-learn jupyter
+```
 
-4. Open the Jupyter Notebook:
+4. Open the notebook:
 
-   ```bash
-   jupyter notebook
-   ```
+```bash
+jupyter notebook notebooks/sales_demand_forecasting.ipynb
+```
 
-5. Open `notebooks/sales_demand_forecasting.ipynb` and execute the cells.
+5. Execute the notebook cells in sequence.
 
 ## Future Improvements
 
-- Compare multiple regression algorithms.
-- Improve feature selection and model evaluation.
-- Use chronological train-test splitting for time-series forecasting.
-- Explore monthly sales forecasting.
-- Build an interactive sales analytics dashboard.
+- Experiment with additional regression algorithms.
+- Improve feature selection and model performance.
+- Explore time-based validation for future sales forecasting.
+- Develop an interactive sales analytics dashboard.
 
 ## Author
 
 **Venkata Dharani**
 
-- GitHub: [Venkata-Dharani](https://github.com/Venkata-Dharani)
+GitHub: [Venkata-Dharani](https://github.com/Venkata-Dharani)
